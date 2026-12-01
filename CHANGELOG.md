@@ -1,3 +1,7 @@
+## 1.0.42 - Stable, 2026-12-01
+
+- Extend automatic GPU distribution to Vulkan. MultiABF prioritizes the assigned Windows adapter while keeping the available Vulkan devices visible.
+
 ## 1.0.41 - Stable, 2026-12-01
 
 - Apply the prepared Direct profile identity to the immediate diagnostic executable declared in the local console API.
