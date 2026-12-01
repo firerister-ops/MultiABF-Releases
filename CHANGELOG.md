@@ -1,3 +1,9 @@
+## 1.0.40 - Stable, 2026-12-01
+
+- Fix combined Direct profile checks when Windows leaves the MAC address blank in a network adapter configuration row.
+- Keep network adapter identifiers and RAM serials consistent in WMI queries that select individual properties.
+- Add a local API operation that runs the selected console diagnostic in a prepared Direct profile and returns the exit code.
+
 ## 1.0.39 - Stable, 2026-11-28
 
 - Recover temporary Direct identity inputs after a forced MultiABF exit for PoE1 and PoE2. The profile can start again without a Windows restart once the previous controller and its clients are gone.
