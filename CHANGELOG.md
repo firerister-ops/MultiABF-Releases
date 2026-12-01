@@ -1,3 +1,8 @@
+## 1.0.41 - Stable, 2026-12-01
+
+- Apply the prepared Direct profile identity to the immediate diagnostic executable declared in the local console API.
+- Keep the launcher exit code and the existing direct console request.
+
 ## 1.0.40 - Stable, 2026-12-01
 
 - Fix combined Direct profile checks when Windows leaves the MAC address blank in a network adapter configuration row.
