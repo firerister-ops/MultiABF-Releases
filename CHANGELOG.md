@@ -1,3 +1,7 @@
+## 1.0.44 - Stable, 2026-12-02
+
+- Restore PoE1 DirectX 11 background render suppression when the renderer layout is supported and the game build has an unresolved CPU ID layout.
+
 ## 1.0.43 - Stable, 2026-12-02
 
 - Fix inherited Windows permissions that could allow standard users to read or write controller data and other Direct profile files.
