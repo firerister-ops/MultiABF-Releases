@@ -6,7 +6,7 @@ Button names below follow the English interface. Change the language under **Set
 
 ## Install and update MultiABF
 
-Download the EXE and checksum file from [official releases](https://github.com/firerister-ops/MultiABF-Releases/releases). Keep the EXE in a permanent local folder. To check the downloaded file in PowerShell, run `Get-FileHash -Algorithm SHA256 'C:\Tools\MultiABF\MultiABF.exe'` using your actual path, then compare the result with SHA256SUMS.txt.
+Use the EXE download link and checksum file on the [official release page](https://github.com/firerister-ops/MultiABF-Releases/releases/latest). Keep the EXE in a permanent local folder. To check the downloaded file in PowerShell, run `Get-FileHash -Algorithm SHA256 'C:\Tools\MultiABF\MultiABF.exe'` using your actual path, then compare the result with SHA256SUMS.txt.
 
 On first run, complete prerequisite setup. MultiABF bundles its .NET runtime. If Visual C++ x64 Runtime is missing or too old, its pinned Microsoft installer is downloaded and checked. Windows may request elevation for installation. Do not disable system protection to dismiss a warning; verify the download source and read the [risk notes](RISKS.md).
 

@@ -8,10 +8,10 @@
 
 MultiABF is a Windows desktop application for creating persistent game profiles and switching between their windows from a single overview. Each profile keeps its own settings and generated identity. Profiles use Direct, including optional separate standard Windows users. Optional DPB integration starts the matching DPB installation for that profile.
 
-**[Download MultiABF 1.0.45](https://auth.aibotforge.pro/updates/multiabf/MultiABF-1.0.45.exe)** · [GitHub release](https://github.com/firerister-ops/MultiABF-Releases/releases/tag/v1.0.45) · [User guide](GUIDE.md) · [Risks and limitations](RISKS.md) · [DPB setup](DPB.md) · [Data storage](DATA.md) · [Troubleshooting](TROUBLESHOOTING.md)
+**[Download MultiABF 1.0.46](https://auth.aibotforge.pro/updates/multiabf/MultiABF-1.0.46.exe)** · [GitHub release](https://github.com/firerister-ops/MultiABF-Releases/releases/tag/v1.0.46) · [User guide](GUIDE.md) · [Risks and limitations](RISKS.md) · [DPB setup](DPB.md) · [Data storage](DATA.md) · [Troubleshooting](TROUBLESHOOTING.md)
 
 
-**Stable 1.0.45 creates Direct profiles faster.** MultiABF collects a shared device snapshot in the background at startup and updates the relevant inventory when Windows reports a device change.
+**Stable 1.0.46 reduces first-start preparation for Direct profiles when only the game config needs applying.** MultiABF reuses prepared components while their files, profile settings and host inventory are current.
 
 > Read the [risks](RISKS.md) before using game accounts. MultiABF does not guarantee protection from account sanctions, anonymity or compatibility with every game/DPB/plugin update. DPB is installed separately; MultiABF does not automatically press Start in a bot.
 
@@ -44,7 +44,7 @@ MultiABF is a Windows desktop application for creating persistent game profiles 
 
 ## Start in five steps
 
-1. Download **MultiABF.exe** and **SHA256SUMS.txt** from the release. Compare the checksum and put the EXE in a permanent folder.
+1. Use the download link in the release notes and get **SHA256SUMS.txt** from the release assets. Compare the checksum and put the EXE in a permanent folder.
 2. Run MultiABF. Allow required prerequisite/driver setup. The EXE includes .NET; a missing supported Visual C++ runtime is downloaded from Microsoft and verified before installation.
 3. Open **Settings → General**. Select your game executable and, if used, its matching DPB executable. These must be paths on this computer.
 4. Select **Create profile**, choose the game and display settings, then **Create**. Creation saves the profile; it does not start the game.
