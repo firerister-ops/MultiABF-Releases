@@ -1,3 +1,8 @@
+## 1.0.43 - Stable, 2026-12-02
+
+- Fix inherited Windows permissions that could allow standard users to read or write controller data and other Direct profile files.
+- Apply updated permissions at startup for existing SeparateUser profiles while retaining their Windows account bindings.
+
 ## 1.0.42 - Stable, 2026-12-01
 
 - Extend automatic GPU distribution to Vulkan. MultiABF prioritizes the assigned Windows adapter while keeping the available Vulkan devices visible.
