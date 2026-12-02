@@ -1,3 +1,8 @@
+## 1.0.46 - Stable, 2026-12-02
+
+- Reduce first-start preparation for Direct profiles when only the game config needs applying.
+- Reuse prepared components while their files, profile settings and host inventory are current.
+
 ## 1.0.45 - Stable, 2026-12-02
 
 - Speed up new Direct profiles by sharing the startup hardware inventory across profiles.
