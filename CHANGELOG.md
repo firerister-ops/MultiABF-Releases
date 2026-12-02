@@ -1,3 +1,8 @@
+## 1.0.47 - Stable, 2026-12-02
+
+- Speed up first preparation of Direct profiles by sharing the WMI compatibility check on the PC.
+- Run the check in the background. Each profile still prepares its own files and reports its own initialization on launch.
+
 ## 1.0.46 - Stable, 2026-12-02
 
 - Reduce first-start preparation for Direct profiles when only the game config needs applying.
