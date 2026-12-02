@@ -1,3 +1,8 @@
+## 1.0.45 - Stable, 2026-12-02
+
+- Speed up new Direct profiles by sharing the startup hardware inventory across profiles.
+- Update the relevant inventory when Windows reports a graphics, storage or network device change.
+
 ## 1.0.44 - Stable, 2026-12-02
 
 - Restore PoE1 DirectX 11 background render suppression when the renderer layout is supported and the game build has an unresolved CPU ID layout.
