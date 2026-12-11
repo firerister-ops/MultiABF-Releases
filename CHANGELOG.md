@@ -1,3 +1,9 @@
+## 1.0.49 - Stable, 2026-12-11
+
+- Remove implicit catalog downloads from CPU launch preparation; local feature data and explicit catalog refresh remain available.
+- Keep each Direct identity check independent. A failed CPU check no longer cancels other identity plans; successful unchanged checks remain reusable.
+- Preserve the remaining IDs when CPU recognition fails for a newly created game child. Keep the requested saved settings and report only the failed channel.
+
 ## 1.0.48 - Stable, 2026-12-11
 
 - Include the game executable name, file version when available, and specific CPU compatibility failure reason in diagnostics.
