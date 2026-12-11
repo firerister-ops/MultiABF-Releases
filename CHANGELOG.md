@@ -1,3 +1,8 @@
+## 1.0.48 - Stable, 2026-12-11
+
+- Include the game executable name, file version when available, and specific CPU compatibility failure reason in diagnostics.
+- Send one report per profile and launch when automatic reporting is enabled, including when the game continues.
+
 ## 1.0.47 - Stable, 2026-12-02
 
 - Speed up first preparation of Direct profiles by sharing the WMI compatibility check on the PC.
