@@ -1,3 +1,9 @@
+## 1.0.50 - Stable, 2026-12-11
+
+- Fixed false Stop failures while a game process was still exiting. Stop remains in progress and completes after the owned process has exited.
+- Removed skipped-ID warnings for prepared WMI channels. Actual identity failures remain visible.
+- Improved automatic CPU identity compatibility by following compiler switch tables. The current updated client is recognized without a per-version catalog entry.
+
 ## 1.0.49 - Stable, 2026-12-11
 
 - Remove implicit catalog downloads from CPU launch preparation; local feature data and explicit catalog refresh remain available.
