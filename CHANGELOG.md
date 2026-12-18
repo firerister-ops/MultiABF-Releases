@@ -1,3 +1,10 @@
+## 1.0.57 - Stable, 2026-12-18
+
+- Disable background rendering for PoE1 and PoE2 with DirectX 11 or Vulkan through the existing profile setting.
+- Keep a Windows-captured frame in memory while rendering is off. Opening the window restores rendering, and returning to the wall refreshes the cache.
+- Recognize Vulkan application objects independently of DX11. A missing Vulkan description leaves verified DX11 support available.
+- Keep rendering enabled while DPB is active. DirectX 12 remains unsupported.
+
 ## 1.0.50 - Stable, 2026-12-11
 
 - Fixed false Stop failures while a game process was still exiting. Stop remains in progress and completes after the owned process has exited.

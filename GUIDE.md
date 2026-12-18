@@ -52,7 +52,7 @@ Paths are stored as absolute paths. Select the installation on the current compu
 
 ### GPU and memory controls
 
-**Distribute Direct clients across GPUs** is disabled by default. When enabled, DirectX 11/12 launches reserve a dedicated GPU before the game resumes. Pending launches and clients with cached rendering count toward distribution; different VRAM capacities are weighted. Disable this option for Vulkan. It assigns new clients; it does not move an already running client to another card or continuously balance measured GPU utilization.
+**Distribute Direct clients across GPUs** is disabled by default. When enabled, DirectX 11/Vulkan launches reserve a dedicated GPU before the game resumes. Pending launches and clients with cached rendering count toward distribution; different VRAM capacities are weighted. It assigns new clients; it does not move an already running client to another card or continuously balance measured GPU utilization.
 
 Open the **Memory** tab for the active Windows pagefile size, next-startup configuration and committed memory. **Grow pagefile when memory is insufficient** is enabled by default, with a **128 GiB** automatic growth limit; the accepted limit range is **32–128 GiB**. Growth requires the normal Windows administrative helper and available disk space. If memory remains insufficient or the limit is reached, queued launches wait.
 
@@ -180,14 +180,14 @@ in the background** is Off by default. Save enables it for that profile only;
 it can also be changed while that profile is running. Other running-profile
 settings remain read-only.
 
-For the verified PoE1 3.29.3c DX11 build in Direct mode, MultiABF obtains a real
+For recognized PoE1 and PoE2 DX11 or Vulkan clients in Direct mode, MultiABF obtains a real
 frame and then suppresses native rendering while the client is on the wall.
 The tile shows **Cache · time**. This is a static image. **Open** restores rendering;
 returning to the wall obtains a fresh frame. Stop/new launch invalidates the old
 cache. Cached pictures are held in memory rather than saved between launches.
 An explicit diagnostic snapshot request can still save its requested image.
 
-PoE2, unsupported images/renderers and active managed DPB retain ordinary
+Unsupported images/renderers, including DX12, and active managed DPB retain ordinary
 rendering with a status explaining the limitation. A failed capture leaves
 rendering On; a failed restore is shown as an error. The mode does not change
 monitor configuration, log into the game or block official game updates.

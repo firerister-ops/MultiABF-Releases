@@ -8,10 +8,10 @@
 
 MultiABF is a Windows desktop application for creating persistent game profiles and switching between their windows from a single overview. Each profile keeps its own settings and generated identity. Profiles use Direct, including optional separate standard Windows users. Optional DPB integration starts the matching DPB installation for that profile.
 
-**[Download MultiABF 1.0.50](https://auth.aibotforge.pro/updates/multiabf/MultiABF-1.0.50.exe)** · [GitHub release](https://github.com/firerister-ops/MultiABF-Releases/releases/tag/v1.0.50) · [User guide](GUIDE.md) · [Risks and limitations](RISKS.md) · [DPB setup](DPB.md) · [Data storage](DATA.md) · [Troubleshooting](TROUBLESHOOTING.md)
+**[Download MultiABF 1.0.57](https://auth.aibotforge.pro/updates/multiabf/MultiABF-1.0.57.exe)** · [GitHub release](https://github.com/firerister-ops/MultiABF-Releases/releases/tag/v1.0.57) · [User guide](GUIDE.md) · [Risks and limitations](RISKS.md) · [DPB setup](DPB.md) · [Data storage](DATA.md) · [Troubleshooting](TROUBLESHOOTING.md)
 
 
-**Stable 1.0.50 fixes Stop and WMI status reporting.** Stop stays in progress until the game has exited, and prepared WMI channels no longer appear as skipped IDs. CPU discovery now follows compiler switch tables without adding a catalog entry for each game patch.
+**Stable 1.0.57 extends background render suppression to PoE1 and PoE2 with DirectX 11 or Vulkan.** The existing profile setting retains a Windows-captured frame in memory. Open restores rendering and returning to the wall refreshes the picture. The game window is not minimized.
 
 > Read the [risks](RISKS.md) before using game accounts. MultiABF does not guarantee protection from account sanctions, anonymity or compatibility with every game/DPB/plugin update. DPB is installed separately; MultiABF does not automatically press Start in a bot.
 
@@ -25,7 +25,7 @@ MultiABF is a Windows desktop application for creating persistent game profiles 
 | Application updates | Download verified stable releases in the background and install on the next launch while profiles and DPB are stopped. The Updates tab also offers manual checking and restart. Older versions need one initial manual update. |
 | Persistent profiles | Create, rename, copy and delete profiles. Saved profile identifiers survive restarts; a copy receives its own identifiers. |
 | Profile IDs | Hover over ID for compact CPU/GPU/RAM and preparation states; click for grouped, scrollable values. New Direct profiles select the complete supported bundle, including current-user/admin CPU, GPU description, Vulkan UUID and Windows group/owner. A failed channel is marked red; ID! warns on the card. Failed IDs use system values while independent verified channels remain active. The full catalogue stays local and out of reports. |
-| Multiple GPUs | Optionally distribute Direct DX11/DX12 launches across dedicated GPUs, counting pending and cached clients. Off by default. |
+| Multiple GPUs | Distribute Direct DX11/Vulkan launches across physical GPUs, or select an adapter for each game in a profile. Pending and cached clients count toward distribution. Off by default. |
 | Memory and pagefile | See Windows committed memory, configure bounded automatic pagefile growth and save a smaller size for the next Windows startup. |
 | Profile isolation | Direct mode keeps profile-specific game configuration and generated hardware/Windows identity values. Optional separate standard Windows users provide an additional account boundary. |
 | Window wall | Select a grid, see window previews and open a running game for direct interaction. Actions stay at the top right of each card. |
@@ -38,7 +38,7 @@ MultiABF is a Windows desktop application for creating persistent game profiles 
 | DPB integration | Launch the appropriate DPB against the managed game PID with private per-profile components/settings. ControlPanel is not required. |
 | Game updates | Use the official standalone launcher to check/update the shared game installation before startup. Running clients block updates rather than being closed. |
 | Diagnostics | Browse operations, filter by profile/result, search, expand stages and technical details, and save an archive. |
-| Background rendering | Optional static cached frame and native GPU draw suppression for the verified PoE1 DX11 Direct build; Off by default. Open restores rendering. |
+| Background rendering | Optional static cached frame and native draw suppression for recognized PoE1/PoE2 DX11 and Vulkan clients. Off by default. Open restores rendering; active DPB keeps rendering enabled. |
 | Bug reports | Describe a problem and send a diagnostic attachment to the ABF server. Blocking-error reports are sent automatically by default; this can be disabled in Settings. Failed deliveries retain a local package. |
 | Managed cleanup | Stop a profile with its DPB. Normal application exit stops managed profiles. Delete a stopped profile together with its owned data and application-created Windows account. |
 

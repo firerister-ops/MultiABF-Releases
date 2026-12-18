@@ -51,8 +51,8 @@ This evidence does not establish universal hardware support, a fixed startup tim
 
 ## Background-render compatibility
 
-The optional cache/render mode currently supports only the verified PoE1 3.29.3c
-DX11 Direct image. It is Off by default and unavailable for active managed DPB.
+The optional cache/render mode supports recognized PoE1 and PoE2 DX11/Vulkan
+Direct clients. DX12 is unsupported. It is Off by default and unavailable for active managed DPB.
 Its cache is static; it is not evidence that a bot, network or game simulation is
 progressing. Unsupported builds keep ordinary rendering. No fifteen/twenty
 in-game capacity or RAM/VRAM reduction is promised.

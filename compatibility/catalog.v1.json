@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": "2026-11-15.1",
+  "revision": "2026-12-18.1",
   "builds": [
     {
       "schema": 1,
@@ -563,7 +563,7 @@
   ],
   "renderRecipes": [
     {
-      "id": "poe1-dx11-app-330-v1",
+      "id": "poe1-dx11-vulkan-app-v1",
       "game": "PathOfExile",
       "renderer": "DX11",
       "appOffset": 168,
@@ -617,6 +617,149 @@
         {
           "bytes": "48895c240848896c2410488974241857415641574881ec90000000488bda488be9488b5128488b4920e800000000488b4520488945284c8d5c24484c895c2430488d5424484889542438488d84248800000048894424404c8b7308488b33493bf60f84000000004533ff660f1f4400004c8bc6488bd5488d4c2420e800000000488bd8488b4d3048394d287200488d4d20e800000000488b55284c893a4c897a08488b0b48890a488b4308488942084c893b4c897b084883452810488b5c24284885db7400b8fffffffff00fc1430883f8017500488b03488bcbff10b8fffffffff00fc1430c83f8017500488b03488bcbff5008488b4528488b40f04885c07400488b00eb00498bc78b9814010000488b442438483b442440720041b9040000004533c0488d542448488d4c2430e800000000488b4424388918488b5424384883c20448895424384883c640493bf60f85000000004c8b5c2430492bd383e2fc41b87b1a8fc5498bcbe800000000898538010000488d4424484c3bd874004d85db7400498b4bf848c1e92041b80100000049d3e0498b53f04903d048f7daf0480115000000004d2bd8498bcbe8000000004c8d9c2490000000498b5b20498b6b28498b7330498be3415f415e5fc3",
           "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffff00ffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00ffffffffffffffffffffffffffff00ffffffffffffffffffffffffffffffffffffffffffff00ffffffffffffffffffffffffffffffffffffffffff00ffffffff00ffffffffffffffffffffffffffffffffffffffff00ffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffff00ffffffff00ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "offset": 0
+        }
+      ],
+      "vulkanMethods": [
+        {
+          "bytes": "48895c2408574883ec208bda488bf9e8ec000000f6c301740dbaa80b0000488bcfe8fa71dd01488b5c2430488bc74883c4205fc3",
+          "mask": "ffffffffffffffffffffffffffffffff00000000ffffffff00ffffffffffffffffff00000000ffffffffffffffffffffffffffff",
+          "offset": 0
+        },
+        {
+          "bytes": "c20000",
+          "mask": "ffffff",
+          "offset": 0
+        },
+        {
+          "bytes": "c20000",
+          "mask": "ffffff",
+          "offset": 0
+        },
+        {
+          "bytes": "c20000",
+          "mask": "ffffff",
+          "offset": 0
+        },
+        {
+          "bytes": "c20000",
+          "mask": "ffffff",
+          "offset": 0
+        },
+        {
+          "bytes": "48895c2418488974242048894c2408574881ec70010000488bf10fb6815005000084c00f8586000000488b81300200004885c0746683b860010000ff745d488b9960050000",
+          "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffff00ffffffffffffffff00ffffffffffffff",
+          "offset": 0
+        },
+        {
+          "bytes": "48895c240848896c24104889742418574883ec40488be9488b0dda807303e88d13feff488bb5600500004881c6d0020000488bceff15e6650802c6442428014889742420",
+          "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ff00000000ffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffff",
+          "offset": 0
+        },
+        {
+          "bytes": "48895c240848896c241056574154415641574881ec800200004c8bf94533e4e88cd6fbff418bf4418bec660f1f44000048c74424680f000000c644247f00f20f100532f53702",
+          "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000",
+          "offset": 0
+        }
+      ]
+    },
+    {
+      "id": "poe2-dx11-vulkan-app-v1",
+      "game": "PathOfExile2",
+      "renderer": "DX11",
+      "appOffset": 168,
+      "flagOffset": 9,
+      "reader": {
+        "bytes": "488b83a8000000807809000f94c2488bcbe800000000",
+        "mask": "ffffffffffffffffffffffffffffffffffff00000000",
+        "offset": 0
+      },
+      "gate": {
+        "bytes": "00004885c9741a488b01488d9550060000483bca0f95c2ff50204c89ad88060000488b8d900c00004885c97413488b01488d95580c0000483bca0f95c2ff502080bdf8120000000f84c6040000488d05ed8b2d02488985980c00004c89bda00c0000488d85980c0000488985d00c0000b80f00000066898590060000c785940600003d000000",
+        "mask": "ffffffffffff00ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00ffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "offset": 64
+      },
+      "methods": [
+        {
+          "bytes": "48895c2408574883ec208bda488bf9e800000000f6c3017400ba40040000488bcfe800000000488b5c2430488bc74883c4205fc3",
+          "mask": "ffffffffffffffffffffffffffffffff00000000ffffffff00ffffffffffffffffff00000000ffffffffffffffffffffffffffff",
+          "offset": 0
+        },
+        {
+          "bytes": "c20000",
+          "mask": "ffffff",
+          "offset": 0
+        },
+        {
+          "bytes": "c20000",
+          "mask": "ffffff",
+          "offset": 0
+        },
+        {
+          "bytes": "c20000",
+          "mask": "ffffff",
+          "offset": 0
+        },
+        {
+          "bytes": "c20000",
+          "mask": "ffffff",
+          "offset": 0
+        },
+        {
+          "bytes": "c20000",
+          "mask": "ffffff",
+          "offset": 0
+        },
+        {
+          "bytes": "4883ec28488b0d00000000e800000000488b0d00000000e800000000488b0d000000004883c428e900000000",
+          "mask": "ffffffffffffff00000000ff00000000ffffff00000000ff00000000ffffff00000000ffffffffff00000000",
+          "offset": 0
+        },
+        {
+          "bytes": "48895c240848896c2410488974241857415641574881ec90000000488bda488be9488b5128488b4920e800000000488b4520488945284c8d5c24484c895c2430488d5424484889542438488d84248800000048894424404c8b7308488b33493bf60f84000000004533ff660f1f4400004c8bc6488bd5488d4c2420e800000000488bd8488b4d3048394d287200488d4d20e800000000488b55284c893a4c897a08488b0b48890a488b4308488942084c893b4c897b084883452810488b5c24284885db7400b8fffffffff00fc1430883f8017500488b03488bcbff10b8fffffffff00fc1430c83f8017500488b03488bcbff5008488b4528488b40f04885c07400488b00eb00498bc78b9814010000488b442438483b442440720041b9040000004533c0488d542448488d4c2430e800000000488b4424388918488b5424384883c20448895424384883c640493bf60f85000000004c8b5c2430492bd383e2fc41b87b1a8fc5498bcbe800000000898538010000488d4424484c3bd874004d85db7400498b4bf848c1e92041b80100000049d3e0498b53f04903d048f7daf0480115000000004d2bd8498bcbe8000000004c8d9c2490000000498b5b20498b6b28498b7330498be3415f415e5fc3",
+          "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffff00ffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00ffffffffffffffffffffffffffff00ffffffffffffffffffffffffffffffffffffffffffff00ffffffffffffffffffffffffffffffffffffffffff00ffffffff00ffffffffffffffffffffffffffffffffffffffff00ffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffff00ffffffff00ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "offset": 0
+        }
+      ],
+      "vulkanMethods": [
+        {
+          "bytes": "48895c2408574883ec208bda488bf9e8ec000000f6c301740dbab00b0000488bcfe8aa44dc01488b5c2430488bc74883c4205fc3",
+          "mask": "ffffffffffffffffffffffffffffffff00000000ffffffff00ffffffffffffffffff00000000ffffffffffffffffffffffffffff",
+          "offset": 0
+        },
+        {
+          "bytes": "c20000",
+          "mask": "ffffff",
+          "offset": 0
+        },
+        {
+          "bytes": "c20000",
+          "mask": "ffffff",
+          "offset": 0
+        },
+        {
+          "bytes": "c20000",
+          "mask": "ffffff",
+          "offset": 0
+        },
+        {
+          "bytes": "c20000",
+          "mask": "ffffff",
+          "offset": 0
+        },
+        {
+          "bytes": "48895c2418488974242048894c2408574881ec70010000488bf10fb6815005000084c00f8586000000488b81300200004885c0746683b860010000ff745d488b9960050000",
+          "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffff00ffffffffffffffff00ffffffffffffff",
+          "offset": 0
+        },
+        {
+          "bytes": "48895c240848896c24104889742418574883ec40488be9488b0dbaff9a03e8dd12feff488bb5600500004881c6d0020000488bceff153e1c0c02c6442428014889742420",
+          "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ff00000000ffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffff",
+          "offset": 0
+        },
+        {
+          "bytes": "48895c240848896c241056574154415641574881ec800200004c8bf94533e4e89cadfbff418bf4418bec660f1f44000048c74424680f000000c644247f00f20f10053a354102",
+          "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000",
           "offset": 0
         }
       ]
