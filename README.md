@@ -4,24 +4,28 @@
 
 <h1 align="center">MultiABF</h1>
 
-<p align="center"><strong>One workspace for independent Path of Exile 1 and Path of Exile 2 windows.</strong></p>
+<p align="center">Manage Path of Exile 1 and 2 profiles and switch between game windows from one workspace.</p>
 
-MultiABF is a Windows desktop application for creating persistent game profiles and switching between their windows from a single overview. Each profile keeps its own settings and generated identity. Profiles use Direct, including optional separate standard Windows users. Optional DPB integration starts the matching DPB installation for that profile.
-
-**[Download MultiABF 1.0.57](https://auth.aibotforge.pro/updates/multiabf/MultiABF-1.0.57.exe)** · [GitHub release](https://github.com/firerister-ops/MultiABF-Releases/releases/tag/v1.0.57) · [User guide](GUIDE.md) · [Risks and limitations](RISKS.md) · [DPB setup](DPB.md) · [Data storage](DATA.md) · [Troubleshooting](TROUBLESHOOTING.md)
-
-
-**Stable 1.0.57 extends background render suppression to PoE1 and PoE2 with DirectX 11 or Vulkan.** The existing profile setting retains a Windows-captured frame in memory. Open restores rendering and returning to the wall refreshes the picture. The game window is not minimized.
-
-> Read the [risks](RISKS.md) before using game accounts. MultiABF does not guarantee protection from account sanctions, anonymity or compatibility with every game/DPB/plugin update. DPB is installed separately; MultiABF does not automatically press Start in a bot.
+<p align="center">
+  <strong><a href="https://github.com/firerister-ops/MultiABF-Releases/releases/latest">Download for Windows x64</a></strong> ·
+  <a href="GUIDE.md">User guide</a> ·
+  <a href="#interface">Screenshots</a> ·
+  <a href="https://discord.gg/TaUVDVVXDK">AI Bot Forge Discord</a>
+</p>
 
 ![MultiABF window wall with two stopped demonstration profiles](images/wall.png)
+
+Each profile keeps its own game settings and identity. The window wall shows all profiles together. Select a running profile to open its window, then use a [keyboard shortcut](images/settings-hotkeys.png) to return to the wall.
+
+[Installation](#start-in-five-steps) · [Risks and limitations](RISKS.md) · [DPB setup](DPB.md) · [Data storage](DATA.md) · [Troubleshooting](TROUBLESHOOTING.md)
+
+> Read the [risks](RISKS.md) before using game accounts. MultiABF does not guarantee protection from account sanctions, anonymity or compatibility with every game/DPB/plugin update. DPB is installed separately; MultiABF does not automatically press Start in a bot.
 
 ## Features
 
 | Feature | What you can do |
 | --- | --- |
-| PoE1 and PoE2 | Keep separate PoE1/DPB1 and PoE2/DPB2 executable paths and choose a game for each new profile. |
+| PoE1 and PoE2 | Save a separate executable path for each game and choose the game when you create a profile. |
 | Application updates | Download verified stable releases in the background and install on the next launch while profiles and DPB are stopped. The Updates tab also offers manual checking and restart. Older versions need one initial manual update. |
 | Persistent profiles | Create, rename, copy and delete profiles. Saved profile identifiers survive restarts; a copy receives its own identifiers. |
 | Profile IDs | Hover over ID for compact CPU/GPU/RAM and preparation states; click for grouped, scrollable values. New Direct profiles select the complete supported bundle, including current-user/admin CPU, GPU description, Vulkan UUID and Windows group/owner. A failed channel is marked red; ID! warns on the card. Failed IDs use system values while independent verified channels remain active. The full catalogue stays local and out of reports. |
@@ -44,7 +48,7 @@ MultiABF is a Windows desktop application for creating persistent game profiles 
 
 ## Start in five steps
 
-1. Use the download link in the release notes and get **SHA256SUMS.txt** from the release assets. Compare the checksum and put the EXE in a permanent folder.
+1. Download the **Windows x64 ZIP** from [the latest release](https://github.com/firerister-ops/MultiABF-Releases/releases/latest) under **Assets**. [Check the ZIP digest](GUIDE.md#install-and-update-multiabf) and extract `MultiABF.exe` to a permanent folder.
 2. Run MultiABF. Allow required prerequisite/driver setup. The EXE includes .NET; a missing supported Visual C++ runtime is downloaded from Microsoft and verified before installation.
 3. Open **Settings → General**. Select your game executable and, if used, its matching DPB executable. These must be paths on this computer.
 4. Select **Create profile**, choose the game and display settings, then **Create**. Creation saves the profile; it does not start the game.
@@ -54,7 +58,7 @@ Read the [full user guide](GUIDE.md) for every setting, hotkey, shutdown/deletio
 
 ## Interface
 
-Screenshots show the actual **1.0.0** release in **English**, captured through its UI snapshot API using an isolated demonstration data directory. Profiles are stopped; these are interface examples, not gameplay or performance evidence. No account credentials or live player windows are shown.
+These screenshots show **MultiABF 1.0.0** in English with stopped demo profiles. Newer releases may have different settings and controls.
 
 | Profile setup | General settings |
 | --- | --- |
@@ -71,7 +75,7 @@ Screenshots show the actual **1.0.0** release in **English**, captured through i
 - The current application uses Direct only. Sandboxie services/drivers are not installed or removed by this release. Legacy Sandboxie profile data is retained; create new Direct profiles to use this version. Creating managed Windows accounts or changing the pagefile can require administrator permission.
 - First preparation is slower than reuse of a prepared profile; experimental separate-user mode can add substantial preparation time. No fixed launch time or client count is promised.
 
-Verification includes PoE1 managed runs and PoE2/DPB2 SDK attachment on owned test machines. It does not prove all gameplay paths, every hardware identity surface or third-party plugin stability. See [known limits and warnings](RISKS.md).
+Earlier testing covered managed PoE1 runs and legacy PoE2/DPB2 SDK attachment on test machines. It does not prove all gameplay paths, every hardware identity surface or third-party plugin stability. See [known limits and warnings](RISKS.md).
 
 ## Reports, data and license
 
